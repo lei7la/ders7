@@ -1,0 +1,88 @@
+{
+  "images": [
+    {
+      "id": 1,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Windup_alarm_clock.jpg",
+      "date": "18 Oct 2020",
+      "name":"Clocks",
+      "views": "9,906 views"
+    },
+    {
+      "id": 2,
+      "url": "https://www.gardendesign.com/pictures/images/675x529Max/site_3/beauty-star-calathea-calathea-ornata-pinstripe-calathea-proven-winners_17336.jpg",
+      "date": "14 Oct 2020",
+      "name":"Plants",
+      "views": "16,100 views"
+    },
+    {
+      "id": 3,
+      "url": "https://i0.wp.com/www.worldwanderista.com/wp-content/uploads/2015/02/sunrise-Cuba-scaled.jpg?fit=1920%2C2560&ssl=1",
+      "date": "12 Oct 2020",
+      "name":"Morning",
+      "views": "12,460 views"
+    },
+    {
+      "id": 4,
+      "url": "https://iq.lelas.net/wp-content/uploads/2025/05/1448-Pinky-1-600x600.webp",
+      "date": "10 Oct 2020",
+      "name":"Pinky",
+      "views": "11,402 views"
+    },
+    {
+      "id": 5,
+      "url": "https://img03.imgsinemalar.com/images/afis_dev/r/rocky-1660915209.jpg",
+      "date": "24 Sep 2020",
+      "name":"Rocky",
+      "views":"16,008 views"
+    },
+    {
+      "id": 6,
+      "url": "https://jysk.az/frontend/web/uploads/product/MB-00007523/237329.jpg",
+      "date": "20 Sep 2020",
+      "name":"Hangers",
+      "views": "12,860 views"
+    },
+    {
+      "id": 7,
+      "url": "https://cdn.shopify.com/s/files/1/0721/5359/6178/files/blog_post_480x480.png?v=1727091518",
+      "date": "16 Sep 2020",
+      "name":"Perfumes",
+      "views": "10,900 views"
+    },
+    {
+      "id": 8,
+      "url": "https://play-lh.googleusercontent.com/bkwNyZNi0Q35IVL5iVpwhSFrPZ-p24W4isdzv27ufwuNDLSDLK8WOUoctMJvF2x1KA=w526-h296-rw",
+      "date": "12 Sep 2020",
+      "name":"Bus",
+      "views": "11,300 views"
+    },
+    {
+      "id": 9,
+      "url": "https://www.travelguide.net/media/new-york.jpeg",
+      "date": "10 Sep 2020",
+      "name":"New York",
+      "views":"42,700 views"
+    },
+    {
+      "id": 10,
+      "url": "https://d1ee3oaj5b5ueh.cloudfront.net/thumbs/680xAUTO_original_article_2021_07_60ec4f1b5d566.jpeg",
+      "date": "8 Sep 2020",
+      "name":"Abstract",
+      "views": "11,402 views"
+    },
+    {
+      "id": 11,
+      "url": "https://static.ticimax.cloud/cdn-cgi/image/width=-,quality=85/62879/uploads/urunresimleri/buyuk/beyaz-gul-buketi--a60e-.jpeg",
+      "date": "4 Sep 2020",
+      "name":"Flowers",
+      "views":"32,906 views"
+    },
+    {
+      "id": 12,
+      "url": "https://m.media-amazon.com/images/M/MV5BZjQ0YTc3YTctMzQ1MS00MTRjLTk4ZDgtMmZmNTM2ZmEwOWE2XkEyXkFqcGc@._V1_.jpg",
+      "date": "28 Aug 2020",
+      "name":"Rosy",
+      "views": "50,700 views"
+    }
+  ]
+}
